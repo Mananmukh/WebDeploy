@@ -19,7 +19,6 @@ permalink: /blog/
   .mm-news-list .mm-news-poster > * { min-width: 0; }
   .mm-news-list .mm-news-thumbnail { display: block; border: 1px solid #d9dfe6; border-radius: 6px; overflow: hidden; }
   .mm-news-list .mm-news-thumbnail img { display: block; width: 100%; height: auto; }
-  .mm-news-list .mm-news-poster-link { display: inline-block; font-weight: 600; text-underline-offset: 0.2em; }
   .mm-news-list a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   @media (max-width: 640px) {
     .mm-news-list .mm-news-item { padding: 1rem; }
@@ -55,13 +54,10 @@ permalink: /blog/
       <div>
         <p>I presented our CHILD Cohort Study research at AI4PH 2026 in Montréal.</p>
         <p class="mm-small"><em>Multimodal machine learning approaches identify distinct early life exposome profiles in Canadian children: An analysis of the CHILD Cohort study.</em></p>
-        <p>
-          <a class="mm-news-poster-link" href="{{ '/assets/AI4PH_2026_Montreal_Mukherjee.pdf' | relative_url }}" target="_blank" rel="noopener">View poster (PDF)</a>
-        </p>
       </div>
-      <a class="mm-news-thumbnail" href="{{ '/assets/AI4PH_2026_Montreal_Mukherjee.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the AI4PH 2026 poster PDF in a new tab">
-        <img src="{{ '/assets/images/AI4PH_2026_Montreal_poster_preview.jpg' | relative_url }}" alt="Preview of the CHILD Cohort Study poster presented at AI4PH 2026" width="1200" height="720" loading="lazy">
-      </a>
+      <div class="mm-news-thumbnail">
+        <img src="{{ '/assets/AI4PH_2026_Montreal_poster_preview.jpg' | relative_url }}" alt="Preview of the CHILD Cohort Study poster presented at AI4PH 2026" width="1200" height="720" loading="lazy">
+      </div>
     </div>
   </article>
 
