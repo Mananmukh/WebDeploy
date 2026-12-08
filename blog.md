@@ -59,7 +59,7 @@ permalink: /blog/
           <a class="mm-news-poster-link" href="{{ '/assets/posters/AI4PH_2026_Montreal_Mukherjee.pdf' | relative_url }}" target="_blank" rel="noopener">View poster (PDF)</a>
         </p>
       </div>
-      <a class="mm-news-thumbnail" href="{{ '/assets/posters/AI4PH_2026_Montreal_Mukherjee.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the AI4PH 2026 poster PDF in a new tab">
+      <a class="mm-news-thumbnail" href="{{ '/assets/AI4PH_2026_Montreal_Mukherjee.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the AI4PH 2026 poster PDF in a new tab">
         <img src="{{ '/assets/images/AI4PH_2026_Montreal_poster_preview.jpg' | relative_url }}" alt="Preview of the CHILD Cohort Study poster presented at AI4PH 2026" width="1200" height="720" loading="lazy">
       </a>
     </div>
