@@ -56,7 +56,7 @@ permalink: /blog/
         <p>I presented our CHILD Cohort Study research at AI4PH 2026 in Montréal.</p>
         <p class="mm-small"><em>Multimodal machine learning approaches identify distinct early life exposome profiles in Canadian children: An analysis of the CHILD Cohort study.</em></p>
         <p>
-          <a class="mm-news-poster-link" href="{{ '/assets/posters/AI4PH_2026_Montreal_Mukherjee.pdf' | relative_url }}" target="_blank" rel="noopener">View poster (PDF)</a>
+          <a class="mm-news-poster-link" href="{{ '/assets/AI4PH_2026_Montreal_Mukherjee.pdf' | relative_url }}" target="_blank" rel="noopener">View poster (PDF)</a>
         </p>
       </div>
       <a class="mm-news-thumbnail" href="{{ '/assets/AI4PH_2026_Montreal_Mukherjee.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the AI4PH 2026 poster PDF in a new tab">
