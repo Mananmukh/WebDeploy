@@ -1,7 +1,7 @@
 ---
 layout: default
 title: News
-permalink: /blog/
+permalink: /news/
 ---
 
 <h1 class="mm-hero-title">News</h1>
